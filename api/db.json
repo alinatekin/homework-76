@@ -1,0 +1,26 @@
+[
+  {
+    "id": "90d86187-bf8c-4b1b-bf0a-fd997d4b30ce",
+    "author": "Alina",
+    "message": "Hello",
+    "datetime": "2026-02-23T21:17:18.850Z"
+  },
+  {
+    "id": "f9be763d-d697-4a2b-832b-29aeefd66468",
+    "author": "Alina",
+    "message": "How are you?",
+    "datetime": "2026-02-23T21:17:25.987Z"
+  },
+  {
+    "id": "a09eeb08-69f2-46a9-9085-b990ba94d288",
+    "author": "John",
+    "message": "Hi, how's it going?",
+    "datetime": "2026-02-23T21:17:42.738Z"
+  },
+  {
+    "id": "dae0d133-599f-4e96-8b5b-5f0f838e0425",
+    "author": "John",
+    "message": "Test works great",
+    "datetime": "2026-02-23T21:17:51.577Z"
+  }
+]
